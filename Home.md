@@ -10,18 +10,18 @@
 
 
 # #03
-### > If statements
+### If statements
 
 
 # #04
-### > While loops
+### While loops
 
 
 # #05
-### > For loops
+### For loops
 
 
-# #01
-### > Other built in functions
+# #06
+### Other built in functions
 
 
