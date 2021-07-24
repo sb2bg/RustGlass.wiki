@@ -3,25 +3,24 @@
 
 # #01
 ### Printing & variable declaration
-
+***
 
 # #02
 ### Functions
-
+***
 
 # #03
 ### If statements
-
+***
 
 # #04
 ### While loops
-
+***
 
 # #05
 ### For loops
-
+***
 
 # #06
 ### Other built in functions
-
-
+***
