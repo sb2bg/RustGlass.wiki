@@ -1,1 +1,1 @@
-GlassLang written by Sullivan Bognar
+Dynamically typed language written in RustLang
